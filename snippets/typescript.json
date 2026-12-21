@@ -1,0 +1,58 @@
+{
+  "Playwright import": {
+    "prefix": "pwimport",
+    "body": ["import { test, expect } from '@playwright/test';", "$0"],
+    "description": "Import test and expect from @playwright/test"
+  },
+  "Playwright test": {
+    "prefix": "pwtest",
+    "body": [
+      "test('${1:has title}', async ({ page }) => {",
+      "  await page.goto('${2:https://example.com}');",
+      "  $0",
+      "});"
+    ],
+    "description": "Playwright test block"
+  },
+  "Playwright describe": {
+    "prefix": "pwdescribe",
+    "body": [
+      "test.describe('${1:group}', () => {",
+      "  test('${2:has title}', async ({ page }) => {",
+      "    $0",
+      "  });",
+      "});"
+    ],
+    "description": "Playwright describe block with a test"
+  },
+  "Playwright goto": {
+    "prefix": "pwgoto",
+    "body": ["await page.goto('${1:https://example.com}');", "$0"],
+    "description": "page.goto"
+  },
+  "Playwright click by role": {
+    "prefix": "pwclick",
+    "body": ["await page.getByRole('${1:button}', { name: '${2:Submit}' }).click();", "$0"],
+    "description": "Click by role and accessible name"
+  },
+  "Playwright fill by label": {
+    "prefix": "pwfill",
+    "body": ["await page.getByLabel('${1:Email}').fill('${2:user@example.com}');", "$0"],
+    "description": "Fill input by label"
+  },
+  "Playwright expect visible": {
+    "prefix": "pwvisible",
+    "body": ["await expect(page.getByText('${1:Welcome}')).toBeVisible();", "$0"],
+    "description": "Expect locator to be visible"
+  },
+  "Playwright expect title": {
+    "prefix": "pwtitle",
+    "body": ["await expect(page).toHaveTitle(/${1:.*}/);", "$0"],
+    "description": "Expect page title"
+  },
+  "Playwright expect URL": {
+    "prefix": "pwurl",
+    "body": ["await expect(page).toHaveURL(/${1:dashboard}/);", "$0"],
+    "description": "Expect page URL"
+  }
+}

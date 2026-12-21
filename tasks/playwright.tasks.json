@@ -1,0 +1,41 @@
+[
+  {
+    "label": "playwright: test current file",
+    "command": "npx",
+    "args": ["playwright", "test", "$ZED_FILENAME"],
+    "save": "all"
+  },
+  {
+    "label": "playwright: test current file (headed)",
+    "command": "npx",
+    "args": ["playwright", "test", "$ZED_FILENAME", "--headed"],
+    "save": "all"
+  },
+  {
+    "label": "playwright: test all",
+    "command": "npx",
+    "args": ["playwright", "test"],
+    "save": "all"
+  },
+  {
+    "label": "playwright: UI mode",
+    "command": "npx",
+    "args": ["playwright", "test", "--ui"],
+    "save": "all"
+  },
+  {
+    "label": "playwright: codegen",
+    "command": "npx",
+    "args": ["playwright", "codegen", "${ZED_SELECTED_TEXT:https://example.com}"]
+  },
+  {
+    "label": "playwright: show HTML report",
+    "command": "npx",
+    "args": ["playwright", "show-report"]
+  },
+  {
+    "label": "playwright: install browsers",
+    "command": "npx",
+    "args": ["playwright", "install"]
+  }
+]
