@@ -1,4 +1,4 @@
-<h1 align="center">Playwright for Zed (Unofficial)</h1>
+<h1 align="center">Playwright Snippets for Zed</h1>
 
 <p align="center">
   Playwright snippets and task templates for the <a href="https://zed.dev">Zed</a> editor.
@@ -69,6 +69,8 @@ Zed's extension API has no Test Explorer or webview panels, so this extension
 can't offer the VS Code extension's test tree, record-at-cursor, or
 pick-locator UI. See the
 [Zed extension docs](https://zed.dev/docs/extensions/developing-extensions).
+Tracked upstream requests and the exact API gaps:
+[docs/upstream-zed-issues.md](docs/upstream-zed-issues.md).
 
 ## License
 

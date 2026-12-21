@@ -1,15 +1,15 @@
 # AGENTS.md
 
-Unofficial, snippets-only Zed extension for Playwright. No build, tests, lint, or CI — don't invent a build step.
+Snippets-only Zed extension for Playwright. No build, tests, lint, or CI — don't invent a build step.
 
 ## Gotchas
 
-- Extension ID `playwright-unofficial` is deliberate — don't rename (incl. `-snippets` suffix) unless asked.
+- Extension ID `playwright-snippets` — `snippets` segment required by Zed registry for snippets-only extensions. Don't drop it.
 - `tasks/playwright.tasks.json` is a template only: extension doesn't load it; users copy it into their project's `.zed/tasks.json`.
 - `snippets/typescript.json` and `snippets/javascript.json` are byte-identical on purpose (Zed matches snippet files by language name). Edit both identically.
 - Tasks use `$ZED_FILENAME`, never `$ZED_RELATIVE_FILE`: Windows relative path has backslashes, Playwright treats positional args as regexes → `Error: No tests found`. Tradeoff: same-basename specs in other folders also run.
 - Debug a task's file arg without launching browsers: `npx playwright test <arg> --list` in target project.
-- Keep README's unofficial/trademark disclaimer and Apache-2.0 attribution to `microsoft/playwright-vscode`.
+- Keep README's non-affiliation/trademark disclaimer and Apache-2.0 attribution to `microsoft/playwright-vscode`.
 
 ## Verify
 
