@@ -60,7 +60,8 @@ Requires Node (`npx`) and `@playwright/test` installed in your project.
 > The "current file" tasks pass only the file name, not its path, because
 > Playwright treats the argument as a regular expression and Windows path
 > backslashes break the match. As a result, spec files with the same name in
-> other folders run too.
+> other folders run too. File names containing regex characters such as
+> `[ ] ( ) + ?` don't match themselves, so those tasks find no tests.
 
 ## Limitations
 
